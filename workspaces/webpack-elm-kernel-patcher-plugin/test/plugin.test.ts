@@ -160,7 +160,8 @@ describe('ElmKernelPatcherPlugin', () => {
       execFileSync(findElmBinary(import.meta.url), ['make', 'src/Main.elm', `--output=${to}`], {
         cwd: fixture,
         env,
-        stdio: 'ignore',
+        // Node adds a piped stderr to the error it throws, so a failed build shows the message of Elm.
+        stdio: ['ignore', 'ignore', 'pipe'],
       })
     }
 
