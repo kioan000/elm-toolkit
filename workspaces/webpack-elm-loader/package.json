@@ -40,6 +40,6 @@
   "devDependencies": {
     "elm": "^0.19.3-0",
     "typescript": "^6.0.3",
-    "webpack": "^5.113.0"
+    "webpack": "^5.114.3"
   }
 }
