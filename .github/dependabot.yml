@@ -11,7 +11,7 @@ updates:
     ignore:
       # typescript-eslint does not support TypeScript 7, and ESLint cannot even
       # load its configuration when that version is installed. Remove this once
-      # https://github.com/typescript-eslint/typescript-eslint/issues/10940 is
+      # https://github.com/typescript-eslint/typescript-eslint/issues/13457 is
       # closed.
       - dependency-name: typescript
         update-types:
